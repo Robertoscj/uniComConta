@@ -1,0 +1,334 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Api/uniComConta.Api.csproj": {}
+  },
+  "projects": {
+    "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Api/uniComConta.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Api/uniComConta.Api.csproj",
+        "projectName": "uniComConta.Api",
+        "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Api/uniComConta.Api.csproj",
+        "packagesPath": "/Users/robertosilva/.nuget/packages/",
+        "outputPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/robertosilva/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj": {
+                "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj"
+              },
+              "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj": {
+                "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj"
+              },
+              "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Infrastructure/uniComConta.Infrastructure.csproj": {
+                "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Infrastructure/uniComConta.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.1, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.0.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.8.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj",
+        "projectName": "uniComConta.Application",
+        "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj",
+        "packagesPath": "/Users/robertosilva/.nuget/packages/",
+        "outputPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/robertosilva/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj": {
+                "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj",
+        "projectName": "uniComConta.Domain",
+        "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj",
+        "packagesPath": "/Users/robertosilva/.nuget/packages/",
+        "outputPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/robertosilva/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Infrastructure/uniComConta.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Infrastructure/uniComConta.Infrastructure.csproj",
+        "projectName": "uniComConta.Infrastructure",
+        "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Infrastructure/uniComConta.Infrastructure.csproj",
+        "packagesPath": "/Users/robertosilva/.nuget/packages/",
+        "outputPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/robertosilva/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj": {
+                "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Application/uniComConta.Application.csproj"
+              },
+              "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj": {
+                "projectPath": "/Users/robertosilva/Desktop/UnicomConta/uniComConta.Domain/uniComConta.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.12.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

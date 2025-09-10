@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "wMBShsNTSJ/POD5N++61CaQJZ7tGtSC3j6KgRldfyuI=",
+  "Source": "uniComConta.Api",
+  "BasePath": "_content/uniComConta.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

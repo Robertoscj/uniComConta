@@ -1,0 +1,6 @@
+@uniComConta.Api_HostAddress = http://localhost:5108
+
+GET {{uniComConta.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
